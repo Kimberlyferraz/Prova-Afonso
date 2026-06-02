@@ -1,0 +1,97 @@
+/* Configurações básicas */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+}
+
+body {
+  background-color: #fff8e1; /* Fundo Creme */
+  color: #4e342e; /* Texto Escuro */
+  text-align: center;
+}
+
+/* Topo */
+.topo {
+  background-color: #d7ccc8; /* Menu Bege */
+  padding: 20px;
+  border-bottom: 2px solid #8d6e63;
+}
+
+.logo {
+  font-size: 28px;
+  color: #4e342e;
+}
+
+.logo span {
+  color: #8d6e63; /* Destaque Marrom */
+}
+
+.slogan {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8d6e63;
+}
+
+/* Alinhamento dos Cards */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+/* Visual do Card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d7ccc8;
+  border-radius: 8px;
+  width: 280px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Faz a foto caber certinho */
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+  font-size: 18px;
+}
+
+.preco {
+  color: #8d6e63;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+/* Botão prático */
+.btn {
+  display: block;
+  background-color: #8d6e63;
+  color: #ffffff;
+  padding: 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #4e342e;
+}
+
+/* Rodapé */
+.rodape {
+  background-color: #4e342e;
+  color: #ffffff;
+  padding: 20px;
+  margin-top: 40px;
+}
